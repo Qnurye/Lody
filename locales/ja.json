@@ -9596,5 +9596,12 @@
   "prs.toast.archivedSessions": "{{count}} 件の関連会話をアーカイブしました",
   "prs.toast.archiveFailed": "会話のアーカイブに失敗しました",
   "sidebar.repo.viewPullRequests": "プルリクエストを表示",
-  "prs.row.openLinkedSession": "関連会話を開く"
+  "prs.row.openLinkedSession": "関連会話を開く",
+  "settings.keyboardShortcuts.collapseSessionRange": "各セッションのショートカットを非表示",
+  "settings.keyboardShortcuts.expandSessionRange": "各セッションのショートカットを表示",
+  "settings.keyboardShortcuts.switchToSessionRange": "セッション {{range}} に切り替え",
+  "settings.keyboardShortcuts.customRange": "カスタム",
+  "settings.keyboardShortcuts.customRangeCount": "{{count}} 件カスタマイズ済み",
+  "settings.keyboardShortcuts.resetTooltip": "デフォルトに戻す",
+  "settings.keyboardShortcuts.reset": "リセット"
 }

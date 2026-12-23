@@ -9596,5 +9596,12 @@
   "prs.toast.archivedSessions": "已封存 {{count}} 個關聯對話",
   "prs.toast.archiveFailed": "封存對話失敗",
   "sidebar.repo.viewPullRequests": "檢視拉取請求",
-  "prs.row.openLinkedSession": "開啟關聯對話"
+  "prs.row.openLinkedSession": "開啟關聯對話",
+  "settings.keyboardShortcuts.collapseSessionRange": "收合個別工作階段快捷鍵",
+  "settings.keyboardShortcuts.expandSessionRange": "展開個別工作階段快捷鍵",
+  "settings.keyboardShortcuts.switchToSessionRange": "切換到工作階段 {{range}}",
+  "settings.keyboardShortcuts.customRange": "自訂",
+  "settings.keyboardShortcuts.customRangeCount": "已自訂 {{count}} 項",
+  "settings.keyboardShortcuts.resetTooltip": "重設為預設值",
+  "settings.keyboardShortcuts.reset": "重設"
 }

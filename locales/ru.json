@@ -9740,5 +9740,12 @@
   "prs.toast.archivedSessions": "Архивировано связанных диалогов: {{count}}",
   "prs.toast.archiveFailed": "Не удалось архивировать диалоги",
   "sidebar.repo.viewPullRequests": "Открыть Pull Requests",
-  "prs.row.openLinkedSession": "Открыть диалог"
+  "prs.row.openLinkedSession": "Открыть диалог",
+  "settings.keyboardShortcuts.collapseSessionRange": "Скрыть сочетания для отдельных сессий",
+  "settings.keyboardShortcuts.expandSessionRange": "Показать сочетания для отдельных сессий",
+  "settings.keyboardShortcuts.switchToSessionRange": "Переключиться на сессию {{range}}",
+  "settings.keyboardShortcuts.customRange": "Изменено",
+  "settings.keyboardShortcuts.customRangeCount": "Изменено: {{count}}",
+  "settings.keyboardShortcuts.resetTooltip": "Сбросить по умолчанию",
+  "settings.keyboardShortcuts.reset": "Сбросить"
 }

@@ -9596,5 +9596,12 @@
   "prs.toast.archivedSessions": "연결된 대화 {{count}}개를 보관했습니다",
   "prs.toast.archiveFailed": "대화 보관에 실패했습니다",
   "sidebar.repo.viewPullRequests": "Pull Requests 보기",
-  "prs.row.openLinkedSession": "연결된 대화 열기"
+  "prs.row.openLinkedSession": "연결된 대화 열기",
+  "settings.keyboardShortcuts.collapseSessionRange": "개별 세션 단축키 접기",
+  "settings.keyboardShortcuts.expandSessionRange": "개별 세션 단축키 펼치기",
+  "settings.keyboardShortcuts.switchToSessionRange": "세션 {{range}}로 전환",
+  "settings.keyboardShortcuts.customRange": "사용자 지정",
+  "settings.keyboardShortcuts.customRangeCount": "{{count}}개 사용자 지정됨",
+  "settings.keyboardShortcuts.resetTooltip": "기본값으로 초기화",
+  "settings.keyboardShortcuts.reset": "초기화"
 }
