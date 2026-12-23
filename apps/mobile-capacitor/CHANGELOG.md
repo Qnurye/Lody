@@ -1,5 +1,35 @@
 # Changelog
 
+## [0.113.2-next](https://github.com/LodyAI/Lody/compare/lody-mobile-v0.113.1...lody-mobile-v0.113.2-next) (2026-12-23)
+
+
+### Features
+
+* add opt-in Streams routing across Lody clients and native builds ([#4771](https://github.com/LodyAI/Lody/issues/4771)) ([e05b930](https://github.com/LodyAI/Lody/commit/e05b9305143c5e489651bead73b85e45d6947e9d))
+* **components:** adopt TanStack Query v5 for Machine RPCs and refactor Sorbet harness ([#4686](https://github.com/LodyAI/Lody/issues/4686)) ([f60be86](https://github.com/LodyAI/Lody/commit/f60be864ca44bb7299094251b3dc9f7fb1fabd97))
+* **e2ee:** [risk:high] name devices from encrypted workspace notes ([#4124](https://github.com/LodyAI/Lody/issues/4124)) ([2fc9f2a](https://github.com/LodyAI/Lody/commit/2fc9f2af660abe38c4deb33b651463913bf51eab))
+* **e2ee:** [risk:medium] manage encryption in Settings instead of a separate console ([#4125](https://github.com/LodyAI/Lody/issues/4125)) ([c5c4336](https://github.com/LodyAI/Lody/commit/c5c4336f6bfef24ff8cf7d2b4b937bf2093b8b87))
+* **i18n:** localize ui primitive defaults and desktop main-process text ([#4859](https://github.com/LodyAI/Lody/issues/4859)) ([1109873](https://github.com/LodyAI/Lody/commit/1109873df8b65932b559275f859137d2aaa04409))
+* let Streams grants, not build flags, enable route selection ([#4863](https://github.com/LodyAI/Lody/issues/4863)) ([26c4dcb](https://github.com/LodyAI/Lody/commit/26c4dcbb9145c1d58ab991efd83994727b6ac41d))
+* **views:** extract pure @lody/views package and render live views in site-docs ([#4400](https://github.com/LodyAI/Lody/issues/4400)) ([6e56b65](https://github.com/LodyAI/Lody/commit/6e56b6597f3f18c4540df2f4ae8803f06cebc860))
+
+
+### Bug Fixes
+
+* **e2ee:** [risk:medium] recovery follow-up for web and desktop ([#4132](https://github.com/LodyAI/Lody/issues/4132)) ([bbbbdd0](https://github.com/LodyAI/Lody/commit/bbbbdd0b94f085d12be97216dfc98a7bbedca23a))
+* **mobile:** resolve shared worker imports in Capacitor Vite build ([#4791](https://github.com/LodyAI/Lody/issues/4791)) ([e8401da](https://github.com/LodyAI/Lody/commit/e8401daa9f55625a2e1ff3ca72ef163c5d7fbcd7))
+
+
+### Performance
+
+* **ci:** accelerate E2EE/Roost suites, static checks, ARM64 runners, and merge queue ([#4716](https://github.com/LodyAI/Lody/issues/4716)) ([c719411](https://github.com/LodyAI/Lody/commit/c71941159cc1e3a9f0fc57fbb6298b19f3bb16f0))
+
+
+### Documentation
+
+* align documentation with current code and remove stale content ([#4900](https://github.com/LodyAI/Lody/issues/4900)) ([5279ba3](https://github.com/LodyAI/Lody/commit/5279ba34ee2a7d03dc7f27f9a566db7837084a3d))
+* recommend the official installer over npx for machine installs ([#4171](https://github.com/LodyAI/Lody/issues/4171)) ([3996a74](https://github.com/LodyAI/Lody/commit/3996a74e2d05ac295f41ff3df2d870092f8a6aa3))
+
 ## [0.112.0](https://github.com/loro-dev/lody/compare/lody-mobile-v0.111.1...lody-mobile-v0.112.0) (2026-11-12)
 
 ### Features
