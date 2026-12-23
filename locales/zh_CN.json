@@ -9592,5 +9592,10 @@
   "prs.toast.archivedSessions": "已归档 {{count}} 个关联对话",
   "prs.toast.archiveFailed": "归档对话失败",
   "sidebar.repo.viewPullRequests": "查看拉取请求",
-  "prs.row.openLinkedSession": "打开关联对话"
+  "prs.row.openLinkedSession": "打开关联对话",
+  "settings.agentRoles.errors.agentConfigRequired": "请选择一个 Agent 配置。",
+  "settings.agentRoles.errors.nameRequired": "请为该角色填写名称。",
+  "settings.mcp.errors.nameRequired": "请为该服务器填写名称。",
+  "settings.projectGroups.wizard.details.membersRequired": "请至少添加一个文件夹或仓库。",
+  "settings.projectGroups.wizard.details.nameRequired": "请为该项目填写名称。"
 }

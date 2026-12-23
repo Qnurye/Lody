@@ -9596,5 +9596,10 @@
   "prs.toast.archivedSessions": "已封存 {{count}} 個關聯對話",
   "prs.toast.archiveFailed": "封存對話失敗",
   "sidebar.repo.viewPullRequests": "檢視拉取請求",
-  "prs.row.openLinkedSession": "開啟關聯對話"
+  "prs.row.openLinkedSession": "開啟關聯對話",
+  "settings.agentRoles.errors.agentConfigRequired": "請選擇一個 Agent 設定。",
+  "settings.agentRoles.errors.nameRequired": "請為此角色輸入名稱。",
+  "settings.mcp.errors.nameRequired": "請為此伺服器輸入名稱。",
+  "settings.projectGroups.wizard.details.membersRequired": "請至少新增一個資料夾或存放庫。",
+  "settings.projectGroups.wizard.details.nameRequired": "請為此專案輸入名稱。"
 }

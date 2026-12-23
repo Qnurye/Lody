@@ -9740,5 +9740,10 @@
   "prs.toast.archivedSessions": "Архивировано связанных диалогов: {{count}}",
   "prs.toast.archiveFailed": "Не удалось архивировать диалоги",
   "sidebar.repo.viewPullRequests": "Открыть Pull Requests",
-  "prs.row.openLinkedSession": "Открыть диалог"
+  "prs.row.openLinkedSession": "Открыть диалог",
+  "settings.agentRoles.errors.agentConfigRequired": "Выберите конфигурацию агента.",
+  "settings.agentRoles.errors.nameRequired": "Укажите название роли.",
+  "settings.mcp.errors.nameRequired": "Укажите название сервера.",
+  "settings.projectGroups.wizard.details.membersRequired": "Добавьте хотя бы одну папку или репозиторий.",
+  "settings.projectGroups.wizard.details.nameRequired": "Укажите название проекта."
 }

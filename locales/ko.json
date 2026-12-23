@@ -9596,5 +9596,10 @@
   "prs.toast.archivedSessions": "연결된 대화 {{count}}개를 보관했습니다",
   "prs.toast.archiveFailed": "대화 보관에 실패했습니다",
   "sidebar.repo.viewPullRequests": "Pull Requests 보기",
-  "prs.row.openLinkedSession": "연결된 대화 열기"
+  "prs.row.openLinkedSession": "연결된 대화 열기",
+  "settings.agentRoles.errors.agentConfigRequired": "에이전트 구성을 선택해 주세요.",
+  "settings.agentRoles.errors.nameRequired": "역할 이름을 입력해 주세요.",
+  "settings.mcp.errors.nameRequired": "서버 이름을 입력해 주세요.",
+  "settings.projectGroups.wizard.details.membersRequired": "폴더 또는 저장소를 하나 이상 추가해 주세요.",
+  "settings.projectGroups.wizard.details.nameRequired": "프로젝트 이름을 입력해 주세요."
 }
