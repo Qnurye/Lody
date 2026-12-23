@@ -9596,5 +9596,8 @@
   "prs.toast.archivedSessions": "연결된 대화 {{count}}개를 보관했습니다",
   "prs.toast.archiveFailed": "대화 보관에 실패했습니다",
   "sidebar.repo.viewPullRequests": "Pull Requests 보기",
-  "prs.row.openLinkedSession": "연결된 대화 열기"
+  "prs.row.openLinkedSession": "연결된 대화 열기",
+  "sessions.fileDiff.viewModeLabel": "보기 모드",
+  "sessions.fileDiff.viewModeDiff": "Diff",
+  "sessions.fileDiff.viewModeFile": "파일"
 }

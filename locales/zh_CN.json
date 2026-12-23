@@ -9592,5 +9592,8 @@
   "prs.toast.archivedSessions": "已归档 {{count}} 个关联对话",
   "prs.toast.archiveFailed": "归档对话失败",
   "sidebar.repo.viewPullRequests": "查看拉取请求",
-  "prs.row.openLinkedSession": "打开关联对话"
+  "prs.row.openLinkedSession": "打开关联对话",
+  "sessions.fileDiff.viewModeLabel": "视图模式",
+  "sessions.fileDiff.viewModeDiff": "差异",
+  "sessions.fileDiff.viewModeFile": "文件"
 }

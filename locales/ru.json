@@ -9740,5 +9740,8 @@
   "prs.toast.archivedSessions": "Архивировано связанных диалогов: {{count}}",
   "prs.toast.archiveFailed": "Не удалось архивировать диалоги",
   "sidebar.repo.viewPullRequests": "Открыть Pull Requests",
-  "prs.row.openLinkedSession": "Открыть диалог"
+  "prs.row.openLinkedSession": "Открыть диалог",
+  "sessions.fileDiff.viewModeLabel": "Режим просмотра",
+  "sessions.fileDiff.viewModeDiff": "Diff",
+  "sessions.fileDiff.viewModeFile": "Файл"
 }
