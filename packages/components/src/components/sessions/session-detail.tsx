@@ -1515,6 +1515,16 @@ const SessionDetail = ({
   const ensureSidePanelTabOrderIncludes = useCallback((tabId: string) => {
     setSidePanelTabOrder((current) => (current.includes(tabId) ? current : [...current, tabId]));
   }, []);
+  const shouldExpandSidebarOnOpenRef = useRef(false);
+  shouldExpandSidebarOnOpenRef.current =
+    !isSidebarOpen ||
+    (activeSidebarTab === null && activeSideSessionId === null && activeViewerTabId === null);
+  const requestSidebarMinWidth = useCallback((minWidthPx: number) => {
+    setSidebarWidthRequest((current) => ({
+      seq: (current?.seq ?? 0) + 1,
+      minWidthPx,
+    }));
+  }, []);
   const activateSidebarTab = useCallback(
     (
       target: string,
@@ -1529,11 +1539,8 @@ const SessionDetail = ({
         ensureSidePanelTabOrderIncludes(tabId);
         selectSidePanelTab(tabId);
         if (reveal) {
-          if (tabId === 'changes' || tabId === 'files') {
-            setSidebarWidthRequest((current) => ({
-              seq: (current?.seq ?? 0) + 1,
-              minWidthPx: CODE_DIFF_SIDEBAR_MIN_WIDTH_PX,
-            }));
+          if ((tabId === 'changes' || tabId === 'files') && shouldExpandSidebarOnOpenRef.current) {
+            requestSidebarMinWidth(CODE_DIFF_SIDEBAR_MIN_WIDTH_PX);
           }
           revealRightSidebar();
           semanticRouterRef.current?.activate('side-panel');
@@ -1590,6 +1597,7 @@ const SessionDetail = ({
       activeSidebarTab,
       detachedPanels,
       ensureSidePanelTabOrderIncludes,
+      requestSidebarMinWidth,
       revealRightSidebar,
       selectSidePanelTab,
     ]
@@ -4236,11 +4244,8 @@ const SessionDetail = ({
       } else {
         ensureSidePanelTabOrderIncludes(tab.id);
         selectSidePanelTab(tab.id);
-        if (tab.type === 'diff' || tab.type === 'file') {
-          setSidebarWidthRequest((current) => ({
-            seq: (current?.seq ?? 0) + 1,
-            minWidthPx: CODE_DIFF_SIDEBAR_MIN_WIDTH_PX,
-          }));
+        if ((tab.type === 'diff' || tab.type === 'file') && shouldExpandSidebarOnOpenRef.current) {
+          requestSidebarMinWidth(CODE_DIFF_SIDEBAR_MIN_WIDTH_PX);
         }
         revealRightSidebar();
         claimCloseTarget();
@@ -4250,6 +4255,7 @@ const SessionDetail = ({
       detachedPanels,
       ensureSidePanelTabOrderIncludes,
       isMobile,
+      requestSidebarMinWidth,
       revealRightSidebar,
       selectSidePanelTab,
     ]
@@ -4669,10 +4675,7 @@ const SessionDetail = ({
           activeSidebarTab === null && activeSideSessionId === null && activeViewerTabId === null;
         const { detached } = activateSidebarTab('pr');
         if (!detached && (!isSidebarOpen || sidebarEmpty)) {
-          setSidebarWidthRequest((current) => ({
-            seq: (current?.seq ?? 0) + 1,
-            minWidthPx: PR_SIDEBAR_MIN_WIDTH_PX,
-          }));
+          requestSidebarMinWidth(PR_SIDEBAR_MIN_WIDTH_PX);
         }
       }
       captureSessionDetailEvent('session/pr_tab_opened', {
@@ -4689,6 +4692,7 @@ const SessionDetail = ({
       isMobile,
       isSidebarOpen,
       replaceSessionUrlPr,
+      requestSidebarMinWidth,
       sessionId,
     ]
   );
@@ -5657,15 +5661,13 @@ const SessionDetail = ({
         return alignSplitPairInTabOrder(reconciled, split);
       });
       handleSidebarTabSelect(draggedTabId);
-      setSidebarWidthRequest((current) => ({
-        seq: (current?.seq ?? 0) + 1,
-        minWidthPx: DEVICE_SPLIT_SIDEBAR_MIN_WIDTH_PX,
-      }));
+      requestSidebarMinWidth(DEVICE_SPLIT_SIDEBAR_MIN_WIDTH_PX);
     },
     [
       detachedPanels.detachedTabIds,
       effectiveSidePanelSplit,
       handleSidebarTabSelect,
+      requestSidebarMinWidth,
       sidePanelTabIds,
     ]
   );
@@ -9119,6 +9121,7 @@ const SessionDetail = ({
           activeSessionFileProviderPending,
           activeSessionFileProviderMessage,
           activeSessionCodeCollabFiles.role,
+          changeFilePaths,
           visualAnnotationReferenceKeysBySession[activeSession.id],
           closedConversationIds.has(activeSession.id),
         ];
