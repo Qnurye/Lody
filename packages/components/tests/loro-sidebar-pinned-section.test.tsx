@@ -1789,6 +1789,23 @@ describe('LoroSidebar pinned section', () => {
       });
       expect(rowOf('custom-row').querySelector('button[aria-label="Settle"]')).toBeNull();
     });
+
+    it('exposes full native title tooltips on sidebar rows without breaking stretched anchors', () => {
+      const longTitle = 'Investigate very long truncated session title in the desktop sidebar';
+      const longRow = makeRow('long-row', { title: longTitle });
+      renderSidebar({
+        organizeMode: 'status',
+        statusNow: new Date(nowMs),
+        updatedItems: [longRow],
+        getUpdatedItemHref: (id) => `/w/chat/${id}`,
+      });
+
+      const row = rowOf('long-row');
+      const titleSpan = row.querySelector<HTMLElement>(`span[title="${longTitle}"]`);
+      const anchor = row.querySelector<HTMLAnchorElement>(`a[title="${longTitle}"]`);
+      expect(titleSpan).not.toBeNull();
+      expect(anchor).not.toBeNull();
+    });
   });
 });
 

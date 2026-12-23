@@ -1383,6 +1383,7 @@ const SessionGroupRow = memo(function SessionGroupRow({
       data-sidebar-title-clip
     >
       <span
+        title={session.title}
         className={cn(
           'sidebar-session-title',
           stylex.props(rowStyles.title).className,
@@ -1691,6 +1692,7 @@ const SessionGroupRow = memo(function SessionGroupRow({
         <a
           href={sessionHref}
           aria-label={session.title}
+          title={session.title}
           // The overlay anchor covers the row, so it is what a drag
           // starts on; left draggable it would drag its link instead.
           draggable={false}

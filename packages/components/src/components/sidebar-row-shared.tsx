@@ -885,7 +885,10 @@ export function SidebarSessionTitleText({
 }) {
   const isUnsent = useSessionUnsentNewConversation(sessionId);
   return (
-    <span className={cn(className, isUnsent && !selected && SIDEBAR_UNSENT_TITLE_CLASS)}>
+    <span
+      title={typeof children === 'string' ? children : undefined}
+      className={cn(className, isUnsent && !selected && SIDEBAR_UNSENT_TITLE_CLASS)}
+    >
       {children}
     </span>
   );

@@ -9596,5 +9596,7 @@
   "prs.toast.archivedSessions": "已封存 {{count}} 個關聯對話",
   "prs.toast.archiveFailed": "封存對話失敗",
   "sidebar.repo.viewPullRequests": "檢視拉取請求",
-  "prs.row.openLinkedSession": "開啟關聯對話"
+  "prs.row.openLinkedSession": "開啟關聯對話",
+  "sessions.status.settledToast": "工作階段已完成",
+  "sessions.status.archivedToast": "工作階段已封存"
 }

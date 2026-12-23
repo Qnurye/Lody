@@ -1673,6 +1673,7 @@ const UpdatedItemRow = memo(function UpdatedItemRow({
         <a
           href={href}
           aria-label={rowAriaLabel}
+          title={item.title}
           {...stylex.props(updatedStyles.anchor)}
           // The overlay anchor covers the row, so it is what a drag starts on;
           // left draggable it would drag its link instead.

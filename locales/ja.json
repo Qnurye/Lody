@@ -9596,5 +9596,7 @@
   "prs.toast.archivedSessions": "{{count}} 件の関連会話をアーカイブしました",
   "prs.toast.archiveFailed": "会話のアーカイブに失敗しました",
   "sidebar.repo.viewPullRequests": "プルリクエストを表示",
-  "prs.row.openLinkedSession": "関連会話を開く"
+  "prs.row.openLinkedSession": "関連会話を開く",
+  "sessions.status.settledToast": "セッションを完了にしました",
+  "sessions.status.archivedToast": "セッションをアーカイブしました"
 }

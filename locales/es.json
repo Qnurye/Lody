@@ -9596,5 +9596,7 @@
   "prs.toast.archivedSessions": "Se archivaron {{count}} conversaciones vinculadas",
   "prs.toast.archiveFailed": "Error al archivar las conversaciones",
   "sidebar.repo.viewPullRequests": "Ver Pull Requests",
-  "prs.row.openLinkedSession": "Abrir conversación"
+  "prs.row.openLinkedSession": "Abrir conversación",
+  "sessions.status.settledToast": "Sesión completada",
+  "sessions.status.archivedToast": "Sesión archivada"
 }

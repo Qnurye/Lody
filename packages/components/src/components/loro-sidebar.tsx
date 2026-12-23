@@ -2387,7 +2387,9 @@ export const LoroSidebar = memo(function LoroSidebar({
                                   )}
                                 >
                                   <span {...stylex.props(shellStyles.repoDot)} />
-                                  <span {...stylex.props(shellStyles.repoTitle)}>{item.title}</span>
+                                  <span title={item.title} {...stylex.props(shellStyles.repoTitle)}>
+                                    {item.title}
+                                  </span>
                                   {item.ageLabel ? (
                                     <span
                                       className={cn(
